@@ -1,0 +1,4 @@
+INFO application started
+WARNING slow operation
+ORA-00942: table or view does not exist
+TNS-12541: no listener
